@@ -110,6 +110,14 @@ Some visualization of my experience...
 
     I launched and supported few customer and exchange "faced" components. Successfully implemented break of a core monolith app into independent parts.
 
+-   May 2026 - Present. [KashLog](https://kashlog.app/),
+
+    **Founder & Developer**, *remote*
+
+    *B2C; personal finance, iOS*
+
+    A private multi-currency expense tracker for iPhone and iPad that tells you day by day whether your monthly budget is on track. Built solo: SwiftUI, SwiftData and CloudKit, plus a Chrome extension and a ChatGPT app. Live on the App Store since September 2026.
+
 
 ### Education
 
