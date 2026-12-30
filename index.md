@@ -139,3 +139,4 @@ Some visualization of my experience...
 * Skype: kashirinas
 * email: kashirinas@rambler.ru
 * Code example: https://github.com/kancom/
+* KashLog discussions: [github.com/kancom/kancom/discussions](https://github.com/kancom/kancom/discussions)
